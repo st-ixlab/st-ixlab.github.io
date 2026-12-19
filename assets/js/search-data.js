@@ -798,6 +798,11 @@ ninja.data = [{
           description: "Photos from 2026 ICML",
           section: "Activities",handler: () => {
               window.location.href = "/activities/2026-icml/";
+            },},{id: "activities-2026-vrst",
+          title: '2026 VRST',
+          description: "Photos from 2026 VRST",
+          section: "Activities",handler: () => {
+              window.location.href = "/activities/2026-vrst/";
             },},{id: "books-the-godfather",
           title: 'The Godfather',
           description: "",
