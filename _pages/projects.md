@@ -42,11 +42,6 @@ nav_order: 5
       <div class="project-name-en">Development of User Model and Performance Evaluation Framework for Human-Physical AI Interaction Usability Enhancement</div>
       <div class="project-meta">– 서울과학기술대학교, ST글로벌랩투랩, 2026.03.01 ~ 2028.02.28</div>
     </div>
-
-    <div class="project-item">
-      <div class="project-name-ko">비전 AI 기반 폐기물 수거함 분석 모델 및 모니터링 시스템 개발</div>
-      <div class="project-meta">– (주)Reco, 산학협력과제, 2025.03.01 ~ 2026.08.31</div>
-    </div>
   </section>
 
   <hr class="project-hr">
@@ -57,6 +52,11 @@ nav_order: 5
 
     <div class="project-year-block">
       <div class="project-year-title">2026</div>
+
+      <div class="project-item">
+        <div class="project-name-ko">비전 AI 기반 폐기물 수거함 분석 모델 및 모니터링 시스템 개발</div>
+        <div class="project-meta">– (주)Reco, 산학협력과제, 2025.03.01 ~ 2026.08.31</div>
+      </div>
 
       <div class="project-item">
         <div class="project-name-en">Development of Evaluation and Adaptive Interaction Framework for XR Usability in Autonomous Driving Environment</div>

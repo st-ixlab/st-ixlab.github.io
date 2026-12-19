@@ -46,23 +46,25 @@ graduate_students:
 
 undergraduate_students:
   - name: Chan Haeng Lee
-    image: members/default_male.jpg    
-    division: "Division of ITM"
-    research_area: "Human-Computer Interaction"    
-  - name: Honggyeong Kim
-    image: members/default_male.jpg  
-    division: "Department of Data Science"      
+    image: members/chan_haeng.jpeg
+    division: "ITM Program"
     research_area: "Human-Computer Interaction"
-  - name: Incoming (2026.12)
-    image: members/placeholder.png
-    status: "Undergraduate Student"
-  - name: Incoming (2026.12)
-    image: members/placeholder.png
-    status: "Undergraduate Student"
-  - name: Incoming (2026.12)
-    image: members/placeholder.png
-    status: "Undergraduate Student"
-    
+  - name: Honggyeong Kim
+    image: members/Honggyeong.png
+    division: "Dept. of Software Convergence"
+    research_area: "Human-Computer Interaction"
+  - name: Jungin Yoon
+    image: members/Jungin.jpg
+    division: "Dept. of ICT Convergence Engineering"
+  - name: Yunhyeong Lee
+    image: members/Yunhyeong.jpeg
+    division: "Dept. of Artificial Intelligence"
+  - name: Myeongki Hong
+    image: members/Myeongki.jpg
+    division: "Dept. of Human AI Engineering"
+  - name: Wongi Hong
+    image: members/hong_wongi.jpg
+    division: "Dept. of Environmental Engineering"
 
 researchers:
   - name: Shee-Ihn Kim
@@ -76,7 +78,11 @@ researchers:
     image: members/elizaveta.jpg
     status: "MS Researcher"
     department: "Department of Data Science"
-    research_area: "MR Visual Understanding"    
+    research_area: "MR Visual Understanding"
+  - name: Yunho Lee
+    image: members/yunho.jpg
+    status: "Researcher"
+    department: "Division of Chinese Language, Literature and Culture"
 
 
 alumni_doctoral:
