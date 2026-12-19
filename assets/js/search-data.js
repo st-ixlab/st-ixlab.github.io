@@ -58,7 +58,18 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/teaching/";
           },
-        },{id: "post-we-are-recruiting-undergraduate-students-for-2026-winter-internship",
+        },{id: "post-three-papers-accepted-to-acm-chi-2027",
+        
+          title: "📄 Three papers **accepted** to **ACM** **CHI** 2027!",
+        
+        description: "Three papers accepted to ACM CHI 2027!",
+        section: "Posts",
+        handler: () => {
+          
+            window.location.href = "/blog/2026/three-papers-accepted-to-acm-chi-2027/";
+          
+        },
+      },{id: "post-we-are-recruiting-undergraduate-students-for-2026-winter-internship",
         
           title: "🧑‍🎓 We are **recruiting** undergraduate students for 2026 Winter Internship!",
         
